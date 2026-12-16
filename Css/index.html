@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        header {
+            background-color: #f0f0f0;
+            padding: 20px;
+            text-align: center;
+        }
+        strong {
+            background-color: #ff0000;
+            color: #ffffff;
+        }
+        li{
+            border-width: 1px;border-style: solid;border-color: #000000; padding: 5px; margin: 5px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Block elements-->
+     <header>
+        Holiday <strong>Specials</strong> 
+     </header>
+     <ul>
+        <li><a href="#">Christmas Goat</a></li>
+        <li>Shopping Voucher</li>
+        <li>Easter</li>
+     </ul>
+      <h1>Subscribe to Our Newsletter</h1>
+
+    <p>Sign up to receive our latest news, updates and information.</p>
+
+    <form action="subscribe" method="post">
+
+        <!-- First Name -->
+         <div>
+        <label for="firstName">First Name:</label><br>
+        <input type="text"
+               id="firstName"
+               name="firstName"
+               placeholder="Enter your first name"
+               required>
+         </div>
+
+        <!-- Last Name -->
+         <div>
+        <label for="lastName">Last Name:</label><br>
+        <input type="text"
+               id="lastName"
+               name="lastName"
+               placeholder="Enter your last name"
+               required>
+        </div>
+
+        <!-- Email Address -->
+        <div>
+        <label for="email">Email Address:</label><br>
+        <input type="email"
+               id="email"
+               name="email"
+               placeholder="Enter your email address"
+               required>
+        
+        </div>
+
+        <!-- Consent -->
+        <div>
+        <input type="checkbox"
+               id="consent"
+               name="consent"
+               value="yes"
+               required>
+        </div>
+
+        <div>
+        <label for="consent">
+            I consent to the use of my email address
+            to receive newsletters and updates.
+        </label>
+        </div>
+
+        <!-- Submit Button -->
+         <div>
+        <button type="submit">Subscribe</button>
+        </div>
+    </form>
+
+
+</body>
+</html>
