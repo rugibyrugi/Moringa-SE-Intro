@@ -4,29 +4,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home | My Personal Website</title>
-    <!--Link to External Stylesheet-->
+
+    <title>Home | Murugi Nthakanio</title>
+
+    <!--link to stylesheet-->
     <link rel="stylesheet" href="css/style.css">
-    <!--Internal Styles-->
-    <style>
-        body{
-            background-color: #eeeeee;
-            font-family: Arial, sans-serif;
-        }
-        h1, h2, h3{
-            color:#070707;
-            text-align: center;
-        }
-    </style>
-
-
 </head>
 
 <body>
 
-    <!-- Header with my name as h1-->
-    <header>
-        <h1 style ="color:rgb(236, 226, 226); font-size: 36px;">Murugi Nthakanio</h1>
+    <!--header and navlinks-->
+    <header class="site-header">
+
+        <h1 class="site-logo">MURUGI N<span>.</span></h1>
 
         <nav>
             <ul>
@@ -35,43 +25,82 @@
                 <li><a href="contact.html">Contact</a></li>
             </ul>
         </nav>
+
     </header>
 
-    <!-- Main Content with welcome paragraph and image with alt text and caption-->
+    <!--insert marquee for design purpose-->
+    <div class="marquee">
+        <div class="marquee-track">
+            <span>
+                ARTIFICIAL INTELLIGENCE ✦ MACHINE LEARNING ✦
+                DATA SCIENCE ✦ CYBERSECURITY ✦ IoT ✦
+                PRECISION AGRICULTURE ✦
+            </span>
+
+            <span aria-hidden="true">
+                ARTIFICIAL INTELLIGENCE ✦ MACHINE LEARNING ✦
+                DATA SCIENCE ✦ CYBERSECURITY ✦ IoT ✦
+                PRECISION AGRICULTURE ✦
+            </span>
+        </div>
+    </div>
+
+    <!--start of main-->
     <main>
-        <!-- Section introducing myself-->
-        <section>
-            <!-- Welcome message (h2)-->
-            <h2>Welcome to My Personal Website!</h2>
 
-            <p>
-                Hello and welcome! My name is Murugi Nthakanio.
-                I am passionate about technology, innovation,
-                artificial intelligence and using data to solve
-                real-world problems.
-            </p>
+        <!--newly learnt hero section. n.b will affect order of stylesheet..oops!-->
+        <section class="hero">
 
-            <p>
-                This website is a little introduction to who I am,
-                my interests, my skills and my professional journey.
-                Feel free to explore and learn more about me!
-            </p>
+            <div class="hero-content">
 
-            <!--Personal Photo using figure and figcaption-->
-            <figure>
-                <img src="images/my-photo.png"
-                     alt="Murugi Nthakanio"
-                     width="300">
+                <p class="eyebrow">HELLO, I'M MURUGI NTHAKANIO</p>/<!--just to introduce what I'm about-->
+
+                <h2>
+                    Technology.
+                    <span>Intelligence.</span>
+                    Innovation.
+                </h2>
+
+                <p>
+                    I am passionate about technology, innovation,
+                    artificial intelligence and using data to solve
+                    real-world problems.
+                </p>
+
+                <p>
+                    This website is a little introduction to who I am,
+                    my interests, my skills and my professional journey.
+                    Feel free to explore and learn more about me!
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="about.html" class="button primary-button">
+                        Discover More
+                    </a>
+
+                    <a href="contact.html" class="button secondary-button">
+                        Get In Touch
+                    </a>
+                </div>
+
+            </div>
+
+            <figure class="hero-image">
+                <img src="images/my-photo.jpg"
+                     alt="profile">
 
                 <figcaption>
                     Murugi Nthakanio.
-                    Passionate about technology, innovation and using data to solve real-world problems.
                 </figcaption>
             </figure>
+
         </section>
 
-        <!-- Introduction -->
-        <section>
+        <!--Brief intro to get attention-->
+        <section class="content-section">
+
+            <p class="eyebrow">GET TO KNOW ME</p><!--acting here as minor heading i.e subtopic-->
+
             <h2>Introduction</h2>
 
             <p>
@@ -93,19 +122,26 @@
                 connect with people who share a passion for
                 technology and innovation.
             </p>
+
         </section>
 
-        <!-- Supplementary Information using aside -->
-        <aside>
+        <!--supplemental 411-->
+        <aside class="highlight-card">
+
             <h3>Did You Know?</h3>
+
             <p>
                 I am particularly interested in how technology
                 can solve challenges affecting African communities.
             </p>
+
         </aside>
 
-        <!-- Article about my passion for technology that makes sense on its own and could be shared independently-->
-        <article>
+        <!--introduce article element-->
+        <article class="content-section">
+
+            <p class="eyebrow">WHAT DRIVES ME</p>
+
             <h2>My Passion for Technology</h2>
 
             <p>
@@ -115,32 +151,52 @@
                 on people's lives.
             </p>
 
-            <!--Use blockquote define a section of quoted text-->
-            <blockquote>
+            <blockquote><!--introduce concept of quotes-->
                 "The future belongs to those who believe in
                 the power of innovation and never stop learning."
             </blockquote>
+
         </article>
 
-        <section>
+        <!--bottom page call to action-->
+        <section class="explore-section">
+
+            <p class="eyebrow">LET'S CONNECT</p><!--anothr subtopic-->
+
             <h2>Explore My Website</h2>
+
             <p>
-                Visit my <a href="about.html">About Me</a> page
-                to discover my hobbies, goals and professional skills.
+                Visit my About Me page to discover my hobbies,
+                goals and professional skills.
             </p>
 
             <p>
-                Visit my
-                <a href="contact.html">Contact</a> page to get in touch.
+                You can also visit my Contact page to get in touch.
             </p>
+
+            <div class="hero-buttons">
+
+                <a href="about.html" class="button primary-button">
+                    About Me
+                </a>
+
+                <a href="contact.html" class="button secondary-button">
+                    Contact Me
+                </a>
+
+            </div>
+
         </section>
 
     </main>
 
-    <!-- Footer with a copyright notice -->
+    <!--footer with copyright-->
     <footer>
+
         <p>&copy; 2026 Murugi Nthakanio. All Rights Reserved.</p>
+
     </footer>
 
 </body>
 </html>
+

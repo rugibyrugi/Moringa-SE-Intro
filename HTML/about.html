@@ -4,30 +4,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Me | Murugi Nthakanio</title>
-    <!--Link to External Stylesheet-->
-    <link rel="stylesheet" href="css/style.css">
-    <!--Internal Styles-->
-    <style>
-        body{
-            background-color: #eeeeee;
-            font-family: Arial, sans-serif;
-        }
-        h1, h2, h3{
-            color:#070707;
-            text-align: center;
-        }
-    </style>
 
+    <title>About Me | Murugi Nthakanio</title>
+
+    <!--external stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
-    <!-- Header (Same as in index.html)-->
-    <header>
-        <h1 style ="color:black; font-size: 36px;">Murugi Nthakanio</h1>
+    <!--Header -->
+    <header class="site-header">
 
-        <!-- Navigation menu -->
+        <h1 class="site-logo">MURUGI N<span>.</span></h1>
+
         <nav>
             <ul>
                 <li><a href="index.html">Home</a></li>
@@ -35,14 +25,36 @@
                 <li><a href="contact.html">Contact</a></li>
             </ul>
         </nav>
+
     </header>
+
+    <!--marquee once more for flex-->
+    <div class="marquee">
+        <div class="marquee-track">
+            <span>
+                ARTIFICIAL INTELLIGENCE ✦ MACHINE LEARNING ✦
+                DATA SCIENCE ✦ CYBERSECURITY ✦ IoT ✦
+                PRECISION AGRICULTURE ✦
+            </span>
+
+            <span aria-hidden="true">
+                ARTIFICIAL INTELLIGENCE ✦ MACHINE LEARNING ✦
+                DATA SCIENCE ✦ CYBERSECURITY ✦ IoT ✦
+                PRECISION AGRICULTURE ✦
+            </span>
+        </div>
+    </div>
 
     <main>
 
-        <section>
-            <h2>Who Am I?</h2>
+        <!-- About Intro put in hero class-->
+        <section class="about-hero">
 
-            <p>
+            <p class="eyebrow">BEHIND THE TECHNOLOGY</p>
+
+            <h2>More Than Just a Passion for Technology.</h2>
+
+            <p class="about-intro">
                 I am a technology enthusiast passionate about
                 Artificial Intelligence, Machine Learning,
                 Data Science and Cybersecurity.
@@ -53,109 +65,196 @@
                 and exploring innovative ways to use technology
                 to create positive change.
             </p>
+
         </section>
 
-        <!-- A section with a bullleted list of hobbies -->
-        <section>
+        <!-- Hobbies and Interests -->
+        <section class="about-section interests-section">
+
+            <p class="eyebrow">WHAT I ENJOY</p><!--another subtopic-->
+
             <h2>My Hobbies and Interests</h2>
 
-            <ul>
-                <li>Learning about Artificial Intelligence and technology</li>
-                <li>Reading and researching emerging technologies</li>
-                <li>Exploring Machine Learning and Data Science projects</li>
-                <li>Travelling and discovering new places</li>
-                <li>Writing and sharing knowledge</li>
-                <li>Entrepreneurship and innovation</li>
+            <p>
+                My curiosity extends beyond technology. I enjoy
+                discovering new ideas, exploring opportunities
+                and continuously expanding my knowledge.
+            </p>
+
+            <ul class="interest-list">
+
+                <li>
+                    <span class="interest-number">01</span><!--numbered list of hobbies-->
+                    <span>Learning about Artificial Intelligence and technology</span>
+                </li>
+
+                <li>
+                    <span class="interest-number">02</span>
+                    <span>Reading and researching emerging technologies</span>
+                </li>
+
+                <li>
+                    <span class="interest-number">03</span>
+                    <span>Exploring Machine Learning and Data Science projects</span>
+                </li>
+
+                <li>
+                    <span class="interest-number">04</span>
+                    <span>Travelling and discovering new places</span>
+                </li>
+
+                <li>
+                    <span class="interest-number">05</span>
+                    <span>Writing and sharing knowledge</span>
+                </li>
+
+                <li>
+                    <span class="interest-number">06</span>
+                    <span>Entrepreneurship and innovation</span>
+                </li>
+
             </ul>
+
         </section>
 
-        <!-- A section with a numbered list of goals -->
-        <section>
+        <!-- 3 goals -->
+        <section class="about-section goals-section">
+
+            <p class="eyebrow">WHERE I'M HEADED</p>
+
             <h2>My Top Three Goals</h2>
 
-            <ol>
-                <li>
-                    Become a leading expert in Artificial Intelligence
-                    and Machine Learning.
-                </li>
+            <div class="goal-card">
 
-                <li>
-                    Grow Agronex into a successful technology venture
-                    transforming agriculture in Africa.
-                </li>
+                <span class="goal-number">01</span>
 
-                <li>
-                    Pursue advanced education and contribute to
-                    technological innovation and development.
-                </li>
-            </ol>
+                <div>
+                    <h3>Master Artificial Intelligence</h3>
+
+                    <p>
+                        Become a leading expert in Artificial Intelligence
+                        and Machine Learning.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="goal-card">
+
+                <span class="goal-number">02</span>
+
+                <div>
+                    <h3>Build Agronex</h3>
+
+                    <p>
+                        Grow Agronex into a successful technology venture
+                        transforming agriculture in Africa.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="goal-card">
+
+                <span class="goal-number">03</span>
+
+                <div>
+                    <h3>Advance Knowledge and Innovation</h3>
+
+                    <p>
+                        Pursue advanced education and contribute to
+                        technological innovation and development.
+                    </p>
+                </div>
+
+            </div>
+
         </section>
 
-        <!-- Skills Table -->
-        <section>
+        <!-- skills table -->
+        <section class="about-section skills-section">
+
+            <p class="eyebrow">MY PROFESSIONAL SKILLS</p>
+
             <h2>My Skills and Competencies</h2>
 
-            <table border="1">
+            <p>
+                A snapshot of the technical and professional skills
+                I continue to develop through learning and practical work.
+            </p>
 
-                <caption>Technical and Professional Skills</caption>
+            <div class="table-wrapper"><!--to make table responsive to small screen using x-axis scrollbar-->
 
-                <thead>
-                    <tr>
-                        <th>Skill Name</th>
-                        <th>Level</th>
-                    </tr>
-                </thead>
+                <table>
 
-                <tbody>
-                    <tr>
-                        <td>HTML</td>
-                        <td>Beginner</td>
-                    </tr>
+                    <caption>Technical and Professional Skills</caption>
 
-                    <tr>
-                        <td>Python Programming</td>
-                        <td>Intermediate</td>
-                    </tr>
+                    <thead>
+                        <tr>
+                            <th>Skill Name</th>
+                            <th>Level</th>
+                        </tr>
+                    </thead>
 
-                    <tr>
-                        <td>Data Analysis</td>
-                        <td>Intermediate</td>
-                    </tr>
+                    <tbody>
 
-                    <tr>
-                        <td>Machine Learning</td>
-                        <td>Intermediate</td>
-                    </tr>
+                        <tr>
+                            <td>HTML</td>
+                            <td><span class="skill-level beginner">Beginner</span></td>
+                        </tr>
 
-                    <tr>
-                        <td>SQL</td>
-                        <td>Intermediate</td>
-                    </tr>
+                        <tr>
+                            <td>Python Programming</td>
+                            <td><span class="skill-level intermediate">Intermediate</span></td>
+                        </tr>
 
-                    <tr>
-                        <td>Power BI and Tableau</td>
-                        <td>Intermediate</td>
-                    </tr>
+                        <tr>
+                            <td>Data Analysis</td>
+                            <td><span class="skill-level intermediate">Intermediate</span></td>
+                        </tr>
 
-                    <tr>
-                        <td>Cybersecurity</td>
-                        <td>Intermediate</td>
-                    </tr>
+                        <tr>
+                            <td>Machine Learning</td>
+                            <td><span class="skill-level intermediate">Intermediate</span></td>
+                        </tr>
 
-                    <tr>
-                        <td>Problem Solving</td>
-                        <td>Advanced</td>
-                    </tr>
-                </tbody>
+                        <tr>
+                            <td>SQL</td>
+                            <td><span class="skill-level intermediate">Intermediate</span></td>
+                        </tr>
 
-            </table>
+                        <tr>
+                            <td>Power BI and Tableau</td>
+                            <td><span class="skill-level intermediate">Intermediate</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>Cybersecurity</td>
+                            <td><span class="skill-level intermediate">Intermediate</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>Problem Solving</td>
+                            <td><span class="skill-level advanced">Advanced</span></td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
         </section>
 
         <!-- More About My Journey -->
-        <section>
+        <section class="about-section journey-section">
+
+            <p class="eyebrow">MY INSPIRATION</p>
+
             <h2>More About My Journey</h2>
 
             <details>
+
                 <summary>What inspires me?</summary>
 
                 <p>
@@ -163,40 +262,68 @@
                     to solve real-world problems, empower communities
                     and create sustainable development.
                 </p>
+
             </details>
 
             <p>
-                <!-- Use abbr element to provide a title for an abbreviation -->
-                I am interested in <abbr title="Artificial Intelligence">AI</abbr>,
+                I am interested in<!--use abbr tag-->
+                <abbr title="Artificial Intelligence">AI</abbr>,
                 <abbr title="Machine Learning">ML</abbr> and
                 <abbr title="Internet of Things">IoT</abbr>.
             </p>
 
-            <p>
-                I am currently working on a project called
-                <a href="https://www.agronex.co.ke" target="_blank">
-                    Agronex
-                </a>,
-                which aims to transform agriculture in Africa using technology.
-
         </section>
 
-        <!-- Supplementary Information using aside -->
-        <aside>
+        <!-- Personal Reminder -->
+        <aside class="personal-reminder">
+
+            <p class="eyebrow">A THOUGHT TO LIVE BY</p>
+
             <h3>A Personal Reminder</h3>
 
             <p>
                 Never stop learning, asking questions and
                 challenging yourself to achieve more.
             </p>
+
         </aside>
+
+        <!-- Explore Other Pages -->
+        <section class="about-explore">
+
+            <p class="eyebrow">CONTINUE EXPLORING</p>
+
+            <h2>Let's Connect</h2>
+
+            <p>
+                Interested in learning more about my work
+                or getting in touch? I'd love to connect.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="index.html" class="button secondary-button">
+                    Back Home
+                </a>
+
+                <a href="contact.html" class="button primary-button">
+                    Contact Me
+                </a>
+
+            </div>
+
+        </section>
 
     </main>
 
     <!-- Footer -->
     <footer>
+
         <p>&copy; 2026 Murugi Nthakanio. All Rights Reserved.</p>
+
     </footer>
 
 </body>
-</html
+</html>
+
+
